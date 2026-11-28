@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-28T10:29-05:00",
+ "generado": "2026-11-28T14:07-05:00",
  "moneda": "COP",
  "pasajeros": 1,
  "tramos": [
@@ -21,9 +21,9 @@
   "ida": "MDE/EOH → BOG",
   "vuelta": "BOG → MDE/EOH"
  },
- "ultimo_run": "20261128T1528Z",
- "ultimo_observado": "2026-11-28T15:28:55Z",
- "ejecuciones": 9,
+ "ultimo_run": "20261128T1907Z",
+ "ultimo_observado": "2026-11-28T19:07:13Z",
+ "ejecuciones": 10,
  "ultimo_run_incompleto": null,
  "actual": {
   "ida": [
@@ -171,9 +171,9 @@
     "aerolinea": "Wingo",
     "vendedor": "Wingo",
     "tipo_vendedor": "aerolinea",
-    "hora_salida": "19:40",
-    "hora_llegada": "20:42",
-    "vuelo": "P5 7276",
+    "hora_salida": "21:15",
+    "hora_llegada": "22:17",
+    "vuelo": "P5 7608",
     "origen": "BOG",
     "destino": "MDE",
     "fuente": "google_flights",
@@ -200,7 +200,7 @@
    },
    {
     "tramo": "ida",
-    "precio": 111430,
+    "precio": 124520,
     "aerolinea": "LATAM",
     "vendedor": "LATAM",
     "tipo_vendedor": "aerolinea",
@@ -266,13 +266,13 @@
     "aerolinea": "Wingo",
     "vendedor": "Wingo",
     "tipo_vendedor": "aerolinea",
-    "hora_salida": "02:45",
-    "hora_llegada": "03:47",
-    "vuelo": "P5 7506",
+    "hora_salida": "21:15",
+    "hora_llegada": "22:17",
+    "vuelo": "P5 7608",
     "origen": "BOG",
     "destino": "MDE",
     "fuente": "google_flights",
-    "franja": "madrugada",
+    "franja": "noche",
     "fecha_vuelo": "2027-03-22"
    },
    {
@@ -322,17 +322,17 @@
    },
    {
     "tramo": "vuelta",
-    "precio": 414020,
+    "precio": 374750,
     "aerolinea": "Avianca",
     "vendedor": "Avianca",
     "tipo_vendedor": "aerolinea",
-    "hora_salida": "04:35",
-    "hora_llegada": "05:35",
-    "vuelo": "AV 9350",
+    "hora_salida": "08:05",
+    "hora_llegada": "09:10",
+    "vuelo": "AV 9260",
     "origen": "BOG",
     "destino": "MDE",
     "fuente": "google_flights",
-    "franja": "madrugada",
+    "franja": "manana",
     "fecha_vuelo": "2027-03-22"
    }
   ]
@@ -362,13 +362,13 @@
     "aerolinea": "Wingo",
     "vendedor": "Wingo",
     "tipo_vendedor": "aerolinea",
-    "hora_salida": "02:45",
-    "hora_llegada": "03:47",
-    "vuelo": "P5 7506",
+    "hora_salida": "21:15",
+    "hora_llegada": "22:17",
+    "vuelo": "P5 7608",
     "origen": "BOG",
     "destino": "MDE",
     "fuente": "google_flights",
-    "franja": "madrugada",
+    "franja": "noche",
     "fecha_vuelo": "2027-03-22"
    }
   ]
@@ -446,6 +446,10 @@
   },
   {
    "run": "20261128T1528Z",
+   "total": 180900
+  },
+  {
+   "run": "20261128T1907Z",
    "total": 180900
   }
  ],
