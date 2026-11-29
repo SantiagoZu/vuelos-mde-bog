@@ -1,4 +1,4 @@
-# ✈️ Vuelos Medellín ⇄ Bogotá — 2026-11-28 22:56 (hora Colombia)
+# ✈️ Vuelos Medellín ⇄ Bogotá — 2026-11-29 02:22 (hora Colombia)
 
 **Viaje completo más barato ahora: $180.900** (1 adulto(s))
 
