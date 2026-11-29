@@ -1,10 +1,14 @@
 {
  "caida_pct_vs_anterior": {
-  "cuando": "2026-11-28T03:19+00:00",
-  "precio": 180900
+  "cuando": "2026-11-29T17:48+00:00",
+  "precio": 122280
  },
  "caida_pct_vs_promedio_7d": {
-  "cuando": "2026-11-28T03:19+00:00",
-  "precio": 180900
+  "cuando": "2026-11-29T17:48+00:00",
+  "precio": 122280
+ },
+ "nuevo_minimo_historico": {
+  "cuando": "2026-11-29T17:48+00:00",
+  "precio": 122280
  }
 }
