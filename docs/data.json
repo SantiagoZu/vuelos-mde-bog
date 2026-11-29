@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T12:48-05:00",
+ "generado": "2026-11-29T14:33-05:00",
  "moneda": "COP",
  "pasajeros": 1,
  "tramos": [
@@ -21,9 +21,9 @@
   "ida": "MDE/EOH → BOG",
   "vuelta": "BOG → MDE/EOH"
  },
- "ultimo_run": "20261129T1747Z",
- "ultimo_observado": "2026-11-29T17:47:40Z",
- "ejecuciones": 13,
+ "ultimo_run": "20261129T1932Z",
+ "ultimo_observado": "2026-11-29T19:32:44Z",
+ "ejecuciones": 14,
  "ultimo_run_incompleto": null,
  "actual": {
   "ida": [
@@ -75,13 +75,13 @@
    {
     "franja": "tarde",
     "tramo": "ida",
-    "precio": 188780,
+    "precio": 61690,
     "aerolinea": "JetSMART",
     "vendedor": "JetSMART",
     "tipo_vendedor": "aerolinea",
-    "hora_salida": "15:22",
-    "hora_llegada": "16:25",
-    "vuelo": "JA 5134",
+    "hora_salida": "17:47",
+    "hora_llegada": "18:50",
+    "vuelo": "JA 5119",
     "origen": "MDE",
     "destino": "BOG",
     "fuente": "google_flights",
@@ -94,9 +94,9 @@
     "aerolinea": "JetSMART",
     "vendedor": "JetSMART",
     "tipo_vendedor": "aerolinea",
-    "hora_salida": "22:27",
-    "hora_llegada": "23:30",
-    "vuelo": "JA 5121",
+    "hora_salida": "21:57",
+    "hora_llegada": "23:00",
+    "vuelo": "JA 5123",
     "origen": "MDE",
     "destino": "BOG",
     "fuente": "google_flights",
@@ -122,7 +122,7 @@
    {
     "franja": "manana",
     "tramo": "vuelta",
-    "precio": 161860,
+    "precio": 60590,
     "aerolinea": "JetSMART",
     "vendedor": "JetSMART",
     "tipo_vendedor": "aerolinea",
@@ -137,7 +137,7 @@
    {
     "franja": "mediodia",
     "tramo": "vuelta",
-    "precio": 60590,
+    "precio": 128180,
     "aerolinea": "JetSMART",
     "vendedor": "JetSMART",
     "tipo_vendedor": "aerolinea",
@@ -189,13 +189,13 @@
     "aerolinea": "JetSMART",
     "vendedor": "JetSMART",
     "tipo_vendedor": "aerolinea",
-    "hora_salida": "22:27",
-    "hora_llegada": "23:30",
-    "vuelo": "JA 5121",
+    "hora_salida": "17:47",
+    "hora_llegada": "18:50",
+    "vuelo": "JA 5119",
     "origen": "MDE",
     "destino": "BOG",
     "fuente": "google_flights",
-    "franja": "noche",
+    "franja": "tarde",
     "fecha_vuelo": "2027-03-19"
    },
    {
@@ -230,6 +230,21 @@
    },
    {
     "tramo": "ida",
+    "precio": 239650,
+    "aerolinea": "Clic",
+    "vendedor": "Clic",
+    "tipo_vendedor": "aerolinea",
+    "hora_salida": "08:40",
+    "hora_llegada": "09:45",
+    "vuelo": "VE 9113",
+    "origen": "EOH",
+    "destino": "BOG",
+    "fuente": "google_flights",
+    "franja": "manana",
+    "fecha_vuelo": "2027-03-19"
+   },
+   {
+    "tramo": "ida",
     "precio": 341340,
     "aerolinea": "Avianca",
     "vendedor": "Avianca",
@@ -242,21 +257,6 @@
     "fuente": "google_flights",
     "franja": "madrugada",
     "fecha_vuelo": "2027-03-19"
-   },
-   {
-    "tramo": "ida",
-    "precio": 399110,
-    "aerolinea": "Clic",
-    "vendedor": "Clic",
-    "tipo_vendedor": "aerolinea",
-    "hora_salida": "17:10",
-    "hora_llegada": "18:15",
-    "vuelo": "VE 9131",
-    "origen": "EOH",
-    "destino": "BOG",
-    "fuente": "google_flights",
-    "franja": "tarde",
-    "fecha_vuelo": "2027-03-19"
    }
   ],
   "vuelta": [
@@ -266,13 +266,13 @@
     "aerolinea": "JetSMART",
     "vendedor": "JetSMART",
     "tipo_vendedor": "aerolinea",
-    "hora_salida": "13:35",
-    "hora_llegada": "14:47",
-    "vuelo": "JA 5114",
+    "hora_salida": "06:50",
+    "hora_llegada": "08:02",
+    "vuelo": "JA 5110",
     "origen": "BOG",
     "destino": "MDE",
     "fuente": "google_flights",
-    "franja": "mediodia",
+    "franja": "manana",
     "fecha_vuelo": "2027-03-22"
    },
    {
@@ -347,13 +347,13 @@
     "aerolinea": "JetSMART",
     "vendedor": "JetSMART",
     "tipo_vendedor": "aerolinea",
-    "hora_salida": "22:27",
-    "hora_llegada": "23:30",
-    "vuelo": "JA 5121",
+    "hora_salida": "17:47",
+    "hora_llegada": "18:50",
+    "vuelo": "JA 5119",
     "origen": "MDE",
     "destino": "BOG",
     "fuente": "google_flights",
-    "franja": "noche",
+    "franja": "tarde",
     "fecha_vuelo": "2027-03-19"
    },
    {
@@ -362,13 +362,13 @@
     "aerolinea": "JetSMART",
     "vendedor": "JetSMART",
     "tipo_vendedor": "aerolinea",
-    "hora_salida": "13:35",
-    "hora_llegada": "14:47",
-    "vuelo": "JA 5114",
+    "hora_salida": "06:50",
+    "hora_llegada": "08:02",
+    "vuelo": "JA 5110",
     "origen": "BOG",
     "destino": "MDE",
     "fuente": "google_flights",
-    "franja": "mediodia",
+    "franja": "manana",
     "fecha_vuelo": "2027-03-22"
    }
   ]
@@ -410,7 +410,7 @@
    }
   ]
  },
- "nuevo_minimo": true,
+ "nuevo_minimo": false,
  "combos": [
   {
    "run": "20261127T0151Z",
@@ -463,6 +463,10 @@
   {
    "run": "20261129T1747Z",
    "total": 122280
+  },
+  {
+   "run": "20261129T1932Z",
+   "total": 122280
   }
  ],
  "historico": {
@@ -496,7 +500,7 @@
      162960,
      162960,
      177600,
-     177600
+     61690
     ],
     "noche": [
      91000,
@@ -516,7 +520,7 @@
      231950,
      231950,
      208150,
-     161860
+     60590
     ],
     "mediodia": [
      89900,
@@ -597,19 +601,19 @@
    },
    "tarde": {
     "tramo": "ida",
-    "precio": 162960,
+    "precio": 61690,
     "aerolinea": "JetSMART",
     "vendedor": "JetSMART",
     "tipo_vendedor": "aerolinea",
-    "hora_salida": "15:22",
-    "hora_llegada": "16:25",
-    "vuelo": "JA 5134",
+    "hora_salida": "17:47",
+    "hora_llegada": "18:50",
+    "vuelo": "JA 5119",
     "origen": "MDE",
     "destino": "BOG",
     "fuente": "google_flights",
     "franja": "tarde",
     "fecha_vuelo": "2027-03-19",
-    "dia": "2026-11-26"
+    "dia": "2026-11-29"
    },
    "noche": {
     "tramo": "ida",
@@ -647,7 +651,7 @@
    },
    "manana": {
     "tramo": "vuelta",
-    "precio": 161860,
+    "precio": 60590,
     "aerolinea": "JetSMART",
     "vendedor": "JetSMART",
     "tipo_vendedor": "aerolinea",
