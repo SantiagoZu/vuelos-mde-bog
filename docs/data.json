@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-28T18:40-05:00",
+ "generado": "2026-11-28T22:56-05:00",
  "moneda": "COP",
  "pasajeros": 1,
  "tramos": [
@@ -21,10 +21,10 @@
   "ida": "MDE/EOH → BOG",
   "vuelta": "BOG → MDE/EOH"
  },
- "ultimo_run": "20261128T1907Z",
- "ultimo_observado": "2026-11-28T19:07:13Z",
- "ejecuciones": 10,
- "ultimo_run_incompleto": "20261128T2339Z",
+ "ultimo_run": "20261129T0355Z",
+ "ultimo_observado": "2026-11-29T03:55:47Z",
+ "ejecuciones": 11,
+ "ultimo_run_incompleto": null,
  "actual": {
   "ida": [
    {
@@ -171,9 +171,9 @@
     "aerolinea": "Wingo",
     "vendedor": "Wingo",
     "tipo_vendedor": "aerolinea",
-    "hora_salida": "21:15",
-    "hora_llegada": "22:17",
-    "vuelo": "P5 7608",
+    "hora_salida": "19:40",
+    "hora_llegada": "20:42",
+    "vuelo": "P5 7276",
     "origen": "BOG",
     "destino": "MDE",
     "fuente": "google_flights",
@@ -266,13 +266,13 @@
     "aerolinea": "Wingo",
     "vendedor": "Wingo",
     "tipo_vendedor": "aerolinea",
-    "hora_salida": "21:15",
-    "hora_llegada": "22:17",
-    "vuelo": "P5 7608",
+    "hora_salida": "02:45",
+    "hora_llegada": "03:47",
+    "vuelo": "P5 7506",
     "origen": "BOG",
     "destino": "MDE",
     "fuente": "google_flights",
-    "franja": "noche",
+    "franja": "madrugada",
     "fecha_vuelo": "2027-03-22"
    },
    {
@@ -362,13 +362,13 @@
     "aerolinea": "Wingo",
     "vendedor": "Wingo",
     "tipo_vendedor": "aerolinea",
-    "hora_salida": "21:15",
-    "hora_llegada": "22:17",
-    "vuelo": "P5 7608",
+    "hora_salida": "02:45",
+    "hora_llegada": "03:47",
+    "vuelo": "P5 7506",
     "origen": "BOG",
     "destino": "MDE",
     "fuente": "google_flights",
-    "franja": "noche",
+    "franja": "madrugada",
     "fecha_vuelo": "2027-03-22"
    }
   ]
@@ -450,6 +450,10 @@
   },
   {
    "run": "20261128T1907Z",
+   "total": 180900
+  },
+  {
+   "run": "20261129T0355Z",
    "total": 180900
   }
  ],
