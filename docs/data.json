@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T14:33-05:00",
+ "generado": "2026-11-29T19:09-05:00",
  "moneda": "COP",
  "pasajeros": 1,
  "tramos": [
@@ -21,9 +21,9 @@
   "ida": "MDE/EOH → BOG",
   "vuelta": "BOG → MDE/EOH"
  },
- "ultimo_run": "20261129T1932Z",
- "ultimo_observado": "2026-11-29T19:32:44Z",
- "ejecuciones": 14,
+ "ultimo_run": "20261130T0009Z",
+ "ultimo_observado": "2026-11-30T00:09:10Z",
+ "ejecuciones": 15,
  "ultimo_run_incompleto": null,
  "actual": {
   "ida": [
@@ -466,6 +466,10 @@
   },
   {
    "run": "20261129T1932Z",
+   "total": 122280
+  },
+  {
+   "run": "20261130T0009Z",
    "total": 122280
   }
  ],
