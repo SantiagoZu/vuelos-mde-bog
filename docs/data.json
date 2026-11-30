@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T03:15-05:00",
+ "generado": "2026-11-30T17:31-05:00",
  "moneda": "COP",
  "pasajeros": 1,
  "tramos": [
@@ -24,7 +24,7 @@
  "ultimo_run": "20261130T0814Z",
  "ultimo_observado": "2026-11-30T08:14:53Z",
  "ejecuciones": 16,
- "ultimo_run_incompleto": null,
+ "ultimo_run_incompleto": "20261130T2230Z",
  "actual": {
   "ida": [
    {
