@@ -1,28 +1,28 @@
-# ✈️ Vuelos Medellín ⇄ Bogotá — 2026-11-30 20:31 (hora Colombia)
+# ✈️ Vuelos Medellín ⇄ Bogotá — 2026-11-30 20:38 (hora Colombia)
 
-**Viaje completo más barato ahora: $180.900** (1 adulto(s))
+**Viaje completo más barato ahora: $151.590** (1 adulto(s))
 
-- 2027-03-19 MDE→BOG 02:22 · Wingo P5 7503 · $91.000 vía Wingo
+- 2027-03-20 MDE→BOG 09:17 · JetSMART JA 5125 · $61.690 vía JetSMART
 - 2027-03-22 BOG→MDE 21:15 · Wingo P5 7608 · $89.900 vía Wingo
 
-Mínimo histórico del viaje completo: **$122.280**
+Mínimo histórico del viaje completo: **$151.590**
 
-## Ida · 2027-03-19 · MDE/EOH → BOG
+## Ida · 2027-03-20 · MDE/EOH → BOG
 
 | Franja | Ahora | Salida | Aerolínea | Vendedor | Mín. histórico (día) |
 |---|---:|---|---|---|---|
-| madrugada | $91.000 | 02:22 MDE→BOG | Wingo | Wingo | $91.000 (2026-11-26) |
-| manana | $91.000 | 07:02 MDE→BOG | Wingo | Wingo | $91.000 (2026-11-26) |
-| mediodia | $228.290 | 11:10 MDE→BOG | LATAM | LATAM | $91.000 (2026-11-26) |
-| tarde | $162.960 | 15:22 MDE→BOG | JetSMART | JetSMART | $61.690 (2026-11-29) |
-| noche | $178.310 | 23:25 MDE→BOG | LATAM | LATAM | $61.690 (2026-11-29) |
+| madrugada | $91.000 | 00:42 MDE→BOG | Wingo | Wingo | $91.000 (2026-11-30) |
+| manana | $61.690 | 09:17 MDE→BOG | JetSMART | JetSMART | $61.690 (2026-11-30) |
+| mediodia | $61.690 | 10:22 MDE→BOG | JetSMART | JetSMART | $61.690 (2026-11-30) |
+| tarde | $61.690 | 17:32 MDE→BOG | JetSMART | JetSMART | $61.690 (2026-11-30) |
+| noche | $61.690 | 21:52 MDE→BOG | JetSMART | JetSMART | $61.690 (2026-11-30) |
 
 ## Vuelta · 2027-03-22 · BOG → MDE/EOH
 
 | Franja | Ahora | Salida | Aerolínea | Vendedor | Mín. histórico (día) |
 |---|---:|---|---|---|---|
-| madrugada | $414.020 | 04:35 BOG→MDE | Avianca | Avianca | $89.900 (2026-11-26) |
-| manana | $216.360 | 06:50 BOG→MDE | JetSMART | JetSMART | $60.590 (2026-11-29) |
-| mediodia | $136.710 | 12:00 BOG→MDE | Wingo | Wingo | $60.590 (2026-11-29) |
-| tarde | $167.690 | 14:40 BOG→MDE | JetSMART | JetSMART | $167.690 (2026-11-26) |
-| noche | $89.900 | 21:15 BOG→MDE | Wingo | Wingo | $89.900 (2026-11-26) |
+| madrugada | $89.900 | 02:45 BOG→MDE | Wingo | Wingo | $89.900 (2026-11-30) |
+| manana | $216.360 | 06:50 BOG→MDE | JetSMART | JetSMART | $216.360 (2026-11-30) |
+| mediodia | $136.710 | 12:00 BOG→MDE | Wingo | Wingo | $136.710 (2026-11-30) |
+| tarde | $167.690 | 14:40 BOG→MDE | JetSMART | JetSMART | $167.690 (2026-11-30) |
+| noche | $89.900 | 21:15 BOG→MDE | Wingo | Wingo | $89.900 (2026-11-30) |
