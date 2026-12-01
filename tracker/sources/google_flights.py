@@ -18,7 +18,7 @@ from . import ResultadoFuente
 log = logging.getLogger(__name__)
 
 FUENTE = "google_flights"
-REINTENTOS = 2  # cada intento ya prueba 2 vías (HTML + RPC)
+REINTENTOS = 3  # cada intento prueba 2 vías (HTML + RPC); también se reintenta si llega vacío
 
 
 DEBUG_DIR = ROOT / "debug"
@@ -153,6 +153,8 @@ def buscar(cfg: Config, run_id: str, ahora: str) -> ResultadoFuente:
                 try:
                     vuelos = _consultar(origen, destino, tramo, cfg)
                     filas = a_observaciones(vuelos, tramo, cfg, run_id, ahora)
+                    if not filas:  # Google a veces responde "bien" pero vacío: reintentar
+                        raise RuntimeError("Google devolvió 0 vuelos")
                     log.info("google_flights %s %s->%s: %d vuelos", tramo.nombre, origen, destino, len(filas))
                     res.observaciones.extend(filas)
                     ultimo_error = None
