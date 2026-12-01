@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T07:11-05:00",
+ "generado": "2026-12-01T11:00-05:00",
  "moneda": "COP",
  "pasajeros": 1,
  "tramos": [
@@ -21,9 +21,9 @@
   "ida": "MDE/EOH → BOG",
   "vuelta": "BOG → MDE/EOH"
  },
- "ultimo_run": "20261201T1211Z",
- "ultimo_observado": "2026-12-01T12:11:20Z",
- "ejecuciones": 2,
+ "ultimo_run": "20261201T1559Z",
+ "ultimo_observado": "2026-12-01T15:59:55Z",
+ "ejecuciones": 3,
  "ultimo_run_incompleto": null,
  "actual": {
   "ida": [
@@ -45,13 +45,13 @@
    {
     "franja": "manana",
     "tramo": "ida",
-    "precio": 91000,
-    "aerolinea": "Wingo",
-    "vendedor": "Wingo",
+    "precio": 61690,
+    "aerolinea": "JetSMART",
+    "vendedor": "JetSMART",
     "tipo_vendedor": "aerolinea",
-    "hora_salida": "07:02",
-    "hora_llegada": "08:00",
-    "vuelo": "P5 7269",
+    "hora_salida": "09:17",
+    "hora_llegada": "10:20",
+    "vuelo": "JA 5125",
     "origen": "MDE",
     "destino": "BOG",
     "fuente": "google_flights",
@@ -60,13 +60,13 @@
    {
     "franja": "mediodia",
     "tramo": "ida",
-    "precio": 91000,
-    "aerolinea": "Wingo",
-    "vendedor": "Wingo",
+    "precio": 61690,
+    "aerolinea": "JetSMART",
+    "vendedor": "JetSMART",
     "tipo_vendedor": "aerolinea",
-    "hora_salida": "10:52",
-    "hora_llegada": "11:50",
-    "vuelo": "P5 7271",
+    "hora_salida": "10:22",
+    "hora_llegada": "11:25",
+    "vuelo": "JA 5113",
     "origen": "MDE",
     "destino": "BOG",
     "fuente": "google_flights",
@@ -75,7 +75,7 @@
    {
     "franja": "tarde",
     "tramo": "ida",
-    "precio": 162960,
+    "precio": 61690,
     "aerolinea": "JetSMART",
     "vendedor": "JetSMART",
     "tipo_vendedor": "aerolinea",
@@ -90,13 +90,13 @@
    {
     "franja": "noche",
     "tramo": "ida",
-    "precio": 91000,
-    "aerolinea": "Wingo",
-    "vendedor": "Wingo",
+    "precio": 61690,
+    "aerolinea": "JetSMART",
+    "vendedor": "JetSMART",
     "tipo_vendedor": "aerolinea",
-    "hora_salida": "18:22",
-    "hora_llegada": "19:20",
-    "vuelo": "P5 7277",
+    "hora_salida": "21:52",
+    "hora_llegada": "22:55",
+    "vuelo": "JA 5121",
     "origen": "MDE",
     "destino": "BOG",
     "fuente": "google_flights",
@@ -185,6 +185,21 @@
   "ida": [
    {
     "tramo": "ida",
+    "precio": 61690,
+    "aerolinea": "JetSMART",
+    "vendedor": "JetSMART",
+    "tipo_vendedor": "aerolinea",
+    "hora_salida": "09:17",
+    "hora_llegada": "10:20",
+    "vuelo": "JA 5125",
+    "origen": "MDE",
+    "destino": "BOG",
+    "fuente": "google_flights",
+    "franja": "manana",
+    "fecha_vuelo": "2027-03-20"
+   },
+   {
+    "tramo": "ida",
     "precio": 91000,
     "aerolinea": "Wingo",
     "vendedor": "Wingo",
@@ -196,21 +211,6 @@
     "destino": "BOG",
     "fuente": "google_flights",
     "franja": "madrugada",
-    "fecha_vuelo": "2027-03-20"
-   },
-   {
-    "tramo": "ida",
-    "precio": 162960,
-    "aerolinea": "JetSMART",
-    "vendedor": "JetSMART",
-    "tipo_vendedor": "aerolinea",
-    "hora_salida": "09:17",
-    "hora_llegada": "10:20",
-    "vuelo": "JA 5125",
-    "origen": "MDE",
-    "destino": "BOG",
-    "fuente": "google_flights",
-    "franja": "manana",
     "fecha_vuelo": "2027-03-20"
    },
    {
@@ -266,13 +266,13 @@
     "aerolinea": "Wingo",
     "vendedor": "Wingo",
     "tipo_vendedor": "aerolinea",
-    "hora_salida": "02:45",
-    "hora_llegada": "03:47",
-    "vuelo": "P5 7506",
+    "hora_salida": "21:15",
+    "hora_llegada": "22:17",
+    "vuelo": "P5 7608",
     "origen": "BOG",
     "destino": "MDE",
     "fuente": "google_flights",
-    "franja": "madrugada",
+    "franja": "noche",
     "fecha_vuelo": "2027-03-22"
    },
    {
@@ -339,21 +339,21 @@
  },
  "agencias": [],
  "combo_actual": {
-  "total": 180900,
+  "total": 151590,
   "tramos": [
    {
     "tramo": "ida",
-    "precio": 91000,
-    "aerolinea": "Wingo",
-    "vendedor": "Wingo",
+    "precio": 61690,
+    "aerolinea": "JetSMART",
+    "vendedor": "JetSMART",
     "tipo_vendedor": "aerolinea",
-    "hora_salida": "00:42",
-    "hora_llegada": "01:40",
-    "vuelo": "P5 7609",
+    "hora_salida": "09:17",
+    "hora_llegada": "10:20",
+    "vuelo": "JA 5125",
     "origen": "MDE",
     "destino": "BOG",
     "fuente": "google_flights",
-    "franja": "madrugada",
+    "franja": "manana",
     "fecha_vuelo": "2027-03-20"
    },
    {
@@ -362,13 +362,13 @@
     "aerolinea": "Wingo",
     "vendedor": "Wingo",
     "tipo_vendedor": "aerolinea",
-    "hora_salida": "02:45",
-    "hora_llegada": "03:47",
-    "vuelo": "P5 7506",
+    "hora_salida": "21:15",
+    "hora_llegada": "22:17",
+    "vuelo": "P5 7608",
     "origen": "BOG",
     "destino": "MDE",
     "fuente": "google_flights",
-    "franja": "madrugada",
+    "franja": "noche",
     "fecha_vuelo": "2027-03-22"
    }
   ]
@@ -419,6 +419,10 @@
   {
    "run": "20261201T1211Z",
    "total": 180900
+  },
+  {
+   "run": "20261201T1559Z",
+   "total": 151590
   }
  ],
  "historico": {
@@ -434,19 +438,19 @@
     ],
     "manana": [
      61690,
-     91000
+     61690
     ],
     "mediodia": [
      61690,
-     91000
+     61690
     ],
     "tarde": [
      61690,
-     162960
+     61690
     ],
     "noche": [
      61690,
-     91000
+     61690
     ]
    },
    "vuelta": {
@@ -474,7 +478,7 @@
   },
   "combo": [
    151590,
-   180900
+   151590
   ]
  },
  "minimos": {
